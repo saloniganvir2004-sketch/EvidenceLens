@@ -93,7 +93,7 @@ source .venv/bin/activate
 Install dependencies
 
 ```bash
-pip install flask whoosh
+pip install flask flask-cors whoosh
 ```
 
 ---
@@ -107,7 +107,7 @@ python indexer/api.py
 The backend starts on
 
 ```
-http://127.0.0.1:5000
+http://127.0.0.1:5001
 ```
 
 ---
