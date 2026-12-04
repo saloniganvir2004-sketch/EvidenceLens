@@ -40,7 +40,7 @@ This project demonstrates browser extension development, backend API integration
 ## Project Structure
 
 ```
-fact-checker-extension/
+EvidenceLens/
 │
 ├── extension/
 │   ├── manifest.json
@@ -56,6 +56,9 @@ fact-checker-extension/
 │   ├── reference_data/
 │   └── index_store/
 │
+├── tests/
+│   └── test_api.py
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
@@ -93,7 +96,7 @@ source .venv/bin/activate
 Install dependencies
 
 ```bash
-pip install flask flask-cors whoosh
+pip install -r requirements.txt
 ```
 
 ---
@@ -109,6 +112,18 @@ The backend starts on
 ```
 http://127.0.0.1:5001
 ```
+
+---
+
+## Running Tests
+
+Run the backend API tests with:
+
+```bash
+python -m pytest -q
+```
+
+The current test suite covers health checks, empty claim validation, successful claim evaluation, and backend error handling.
 
 ---
 
